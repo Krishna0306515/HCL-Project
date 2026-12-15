@@ -1,0 +1,15 @@
+{
+  "name": "EduSight",
+  "dataColors": ["#2563EB", "#16866B", "#D29932", "#D64F61", "#7898F3"],
+  "background": "#F4F7FB",
+  "foreground": "#182238",
+  "tableAccent": "#2563EB",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [{ "fontFamily": "Arial", "fontSize": 12, "fontColor": "#182238" }],
+        "background": [{ "color": "#FFFFFF", "transparency": 0 }]
+      }
+    }
+  }
+}

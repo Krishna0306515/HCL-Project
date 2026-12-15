@@ -1,0 +1,46 @@
+Student Count =
+COUNTROWS ( StudentResults )
+
+Average Attendance =
+AVERAGE ( StudentResults[attendance] )
+
+Average Score =
+AVERAGE ( StudentResults[average_score] )
+
+Pass Rate =
+DIVIDE (
+    CALCULATE (
+        COUNTROWS ( StudentResults ),
+        StudentResults[pass_status] = "Pass"
+    ),
+    CALCULATE (
+        COUNTROWS ( StudentResults ),
+        StudentResults[academic_status] = "Complete"
+    ),
+    0
+)
+
+Low Attendance Count =
+CALCULATE (
+    COUNTROWS ( StudentResults ),
+    StudentResults[low_attendance_flag] = "Y"
+)
+
+Topper Name =
+VAR TopScore =
+    MAXX ( ALLSELECTED ( StudentResults[student_id] ), [Average Score] )
+RETURN
+    CONCATENATEX (
+        FILTER (
+            ALLSELECTED ( StudentResults ),
+            [Average Score] = TopScore
+        ),
+        StudentResults[name],
+        ", "
+    )
+
+Incomplete Records =
+CALCULATE (
+    COUNTROWS ( StudentResults ),
+    StudentResults[academic_status] = "Incomplete"
+)

@@ -1,0 +1,201 @@
+student_id,name,class,attendance,mathematics,science,english,history,absent_subjects,average_score,academic_status,pass_status,grade,overall_rank,class_rank,low_attendance_flag,risk_status
+ST0001,Aarav Sharma,8-A,93.5,60.3,49.2,53.2,49.7,0,53.1,Complete,Pass,D,192,33,N,At Risk
+ST0002,Aditi Iyer,8-B,89.7,85.1,77.0,79.8,86.2,0,82.0,Complete,Pass,A,61,12,N,Good
+ST0003,Arjun Verma,9-A,96.4,72.2,66.0,69.1,68.6,0,69.0,Complete,Pass,C,147,26,N,Average
+ST0004,Ananya Gupta,9-B,100.0,61.2,67.9,74.8,67.4,0,67.8,Complete,Pass,C,151,26,N,Average
+ST0005,Vihaan Nair,10-A,78.6,55.4,52.6,52.4,51.5,0,53.0,Complete,Pass,D,193,33,N,At Risk
+ST0006,Ishita Patel,10-B,82.4,83.0,83.3,74.0,80.0,0,80.1,Complete,Pass,A,75,12,N,Good
+ST0007,Reyansh Kapoor,8-A,82.5,77.7,75.5,74.0,66.9,0,73.5,Complete,Pass,B,126,17,N,Average
+ST0008,Myra Das,8-B,86.9,76.1,78.9,84.2,75.7,0,78.7,Complete,Pass,B,87,17,N,Good
+ST0009,Kabir Mehta,9-A,82.8,94.3,72.1,81.0,79.6,0,81.8,Complete,Pass,A,62,17,N,Good
+ST0010,Saanvi Joshi,9-B,67.0,69.7,88.2,74.6,79.2,0,77.9,Complete,Pass,B,91,12,Y,At Risk
+ST0011,Dhruv Singh,10-A,91.7,81.5,79.7,80.1,75.1,0,79.1,Complete,Pass,B,85,15,N,Good
+ST0012,Kiara Rao,10-B,81.3,85.3,85.1,98.8,79.7,0,87.2,Complete,Pass,A,33,7,N,Good
+ST0013,Aarav Sharma,8-A,70.9,90.3,73.5,62.6,69.7,0,74.0,Complete,Pass,B,120,16,Y,At Risk
+ST0014,Aditi Iyer,8-B,75.5,91.7,76.0,88.3,81.4,0,84.4,Complete,Pass,A,46,7,N,Good
+ST0015,Arjun Verma,9-A,76.3,61.9,60.1,60.4,55.5,0,59.5,Complete,Pass,D,183,31,N,At Risk
+ST0016,Ananya Gupta,9-B,74.7,80.6,76.9,73.3,70.2,0,75.2,Complete,Pass,B,112,17,Y,At Risk
+ST0017,Vihaan Nair,10-A,82.9,74.5,57.6,67.3,83.0,0,70.6,Complete,Pass,B,142,25,N,Average
+ST0018,Ishita Patel,10-B,97.6,100.0,100.0,92.4,92.9,0,96.3,Complete,Pass,A+,3,1,N,Excellent
+ST0019,Reyansh Kapoor,8-A,90.3,69.1,64.4,78.6,64.3,0,69.1,Complete,Pass,C,146,24,N,Average
+ST0020,Myra Das,8-B,83.4,91.1,92.8,92.9,93.6,0,92.6,Complete,Pass,A+,12,2,N,Good
+ST0021,Kabir Mehta,9-A,100.0,67.4,61.0,65.6,65.8,0,65.0,Complete,Pass,C,167,29,N,Average
+ST0022,Saanvi Joshi,9-B,81.7,82.2,84.9,71.7,74.3,0,78.3,Complete,Pass,B,89,11,N,Good
+ST0023,Dhruv Singh,10-A,82.7,55.9,56.3,70.4,62.6,0,61.3,Complete,Pass,C,179,30,N,Average
+ST0024,Kiara Rao,10-B,79.4,69.1,70.8,65.3,85.8,0,72.8,Complete,Pass,B,132,24,N,Average
+ST0025,Aarav Sharma,8-A,85.0,100.0,90.0,100.0,93.3,0,95.8,Complete,Pass,A+,4,1,N,Good
+ST0026,Aditi Iyer,8-B,92.1,66.3,55.3,55.4,64.0,0,60.2,Complete,Pass,C,182,33,N,Average
+ST0027,Arjun Verma,9-A,73.2,82.0,96.2,89.1,93.4,0,90.2,Complete,Pass,A+,23,7,Y,At Risk
+ST0028,Ananya Gupta,9-B,80.2,85.7,91.4,82.9,69.3,0,82.3,Complete,Pass,A,59,7,N,Good
+ST0029,Vihaan Nair,10-A,100.0,78.9,81.9,86.5,76.1,0,80.8,Complete,Pass,A,71,10,N,Good
+ST0030,Ishita Patel,10-B,77.6,68.7,69.3,83.4,72.4,0,73.4,Complete,Pass,B,128,23,N,Average
+ST0031,Reyansh Kapoor,8-A,89.8,83.1,85.4,71.3,69.7,0,77.4,Complete,Pass,B,99,13,N,Good
+ST0032,Myra Das,8-B,85.3,76.3,87.0,68.2,64.8,0,74.1,Complete,Pass,B,119,22,N,Average
+ST0033,Kabir Mehta,9-A,86.9,81.4,71.6,73.8,73.1,0,75.0,Complete,Pass,B,113,24,N,Good
+ST0034,Saanvi Joshi,9-B,85.0,69.8,83.0,75.9,82.8,0,77.9,Complete,Pass,B,91,12,N,Good
+ST0035,Dhruv Singh,10-A,80.8,83.5,85.2,80.5,69.7,0,79.7,Complete,Pass,B,79,12,N,Good
+ST0036,Kiara Rao,10-B,88.7,81.4,67.4,66.0,44.5,0,64.8,Complete,Pass,C,170,30,N,Average
+ST0037,Aarav Sharma,8-A,88.4,73.9,81.6,81.4,80.8,0,79.4,Complete,Pass,B,81,11,N,Good
+ST0038,Aditi Iyer,8-B,95.3,79.8,80.1,80.2,76.6,0,79.2,Complete,Pass,B,83,16,N,Good
+ST0039,Arjun Verma,9-A,100.0,66.2,73.0,58.0,55.8,0,63.2,Complete,Pass,C,173,30,N,Average
+ST0040,Ananya Gupta,9-B,84.2,74.9,70.8,74.8,51.9,0,68.1,Complete,Pass,C,150,25,N,Average
+ST0041,Vihaan Nair,10-A,100.0,85.1,70.4,89.4,76.3,0,80.3,Complete,Pass,A,73,11,N,Good
+ST0042,Ishita Patel,10-B,100.0,78.1,75.5,81.3,74.3,0,77.3,Complete,Pass,B,100,18,N,Good
+ST0043,Reyansh Kapoor,8-A,89.2,98.3,88.5,82.7,94.3,0,91.0,Complete,Pass,A+,18,3,N,Good
+ST0044,Myra Das,8-B,76.7,52.5,42.9,57.4,47.5,0,50.1,Complete,Pass,D,197,34,N,At Risk
+ST0045,Kabir Mehta,9-A,88.6,72.2,90.8,84.5,78.1,0,81.4,Complete,Pass,A,65,18,N,Good
+ST0046,Saanvi Joshi,9-B,73.5,54.9,45.7,44.2,49.3,0,48.5,Complete,Pass,D,199,33,Y,At Risk
+ST0047,Dhruv Singh,10-A,85.5,75.8,68.8,67.8,75.6,0,72.0,Complete,Pass,B,137,22,N,Average
+ST0048,Kiara Rao,10-B,79.6,57.8,48.8,47.8,50.7,0,51.3,Complete,Pass,D,196,32,N,At Risk
+ST0049,Aarav Sharma,8-A,93.9,90.9,81.4,91.5,90.9,0,88.7,Complete,Pass,A,27,6,N,Good
+ST0050,Aditi Iyer,8-B,88.4,73.4,60.4,59.8,66.3,0,65.0,Complete,Pass,C,167,30,N,Average
+ST0051,Arjun Verma,9-A,69.1,86.6,100.0,100.0,100.0,0,96.6,Complete,Pass,A+,2,2,Y,At Risk
+ST0052,Ananya Gupta,9-B,91.2,77.9,81.4,84.2,83.6,0,81.8,Complete,Pass,A,62,8,N,Good
+ST0053,Vihaan Nair,10-A,95.3,89.8,90.3,84.6,85.3,0,87.5,Complete,Pass,A,30,4,N,Good
+ST0054,Ishita Patel,10-B,68.4,79.2,76.7,80.1,73.9,0,77.5,Complete,Pass,B,98,17,Y,At Risk
+ST0055,Reyansh Kapoor,8-A,94.5,100.0,88.6,100.0,93.5,0,95.5,Complete,Pass,A+,5,2,N,Excellent
+ST0056,Myra Das,8-B,67.1,66.5,65.6,81.3,69.6,0,70.8,Complete,Pass,B,141,25,Y,At Risk
+ST0057,Kabir Mehta,9-A,81.2,69.6,61.7,55.2,79.8,0,66.6,Complete,Pass,C,156,27,N,Average
+ST0058,Saanvi Joshi,9-B,86.2,64.2,70.0,64.8,50.5,0,62.4,Complete,Pass,C,174,28,N,Average
+ST0059,Dhruv Singh,10-A,88.7,65.5,77.6,65.4,76.2,0,71.2,Complete,Pass,B,140,24,N,Average
+ST0060,Kiara Rao,10-B,85.8,82.2,64.3,81.2,83.2,0,77.7,Complete,Pass,B,96,15,N,Good
+ST0061,Aarav Sharma,8-A,98.7,80.7,61.7,85.9,76.9,0,76.3,Complete,Pass,B,107,15,N,Good
+ST0062,Aditi Iyer,8-B,94.5,73.9,80.5,60.7,83.2,0,74.6,Complete,Pass,B,117,21,N,Average
+ST0063,Arjun Verma,9-A,88.1,91.1,72.2,94.0,89.8,0,86.8,Complete,Pass,A,35,9,N,Good
+ST0064,Ananya Gupta,9-B,92.2,100.0,94.8,72.3,92.6,0,89.9,Complete,Pass,A,26,3,N,Good
+ST0065,Vihaan Nair,10-A,77.2,54.5,63.7,52.2,76.2,0,61.6,Complete,Pass,C,177,29,N,Average
+ST0066,Ishita Patel,10-B,86.6,71.9,79.7,88.4,76.9,0,79.2,Complete,Pass,B,83,13,N,Good
+ST0067,Reyansh Kapoor,8-A,84.0,81.2,84.5,89.2,70.5,0,81.4,Complete,Pass,A,65,8,N,Good
+ST0068,Myra Das,8-B,99.7,59.2,66.6,77.8,54.8,0,64.6,Complete,Pass,C,171,31,N,Average
+ST0069,Kabir Mehta,9-A,84.9,93.9,78.8,82.0,89.1,0,85.9,Complete,Pass,A,37,11,N,Good
+ST0070,Saanvi Joshi,9-B,93.2,74.9,64.6,66.5,69.3,0,68.8,Complete,Pass,C,148,24,N,Average
+ST0071,Dhruv Singh,10-A,83.4,78.2,68.2,73.3,73.8,0,73.4,Complete,Pass,B,128,21,N,Average
+ST0072,Kiara Rao,10-B,74.9,70.2,61.6,61.8,71.1,0,66.2,Complete,Pass,C,158,26,Y,At Risk
+ST0073,Aarav Sharma,8-A,91.6,87.2,62.8,72.9,71.2,0,73.5,Complete,Pass,B,126,17,N,Average
+ST0074,Aditi Iyer,8-B,91.7,75.9,69.5,76.2,77.3,0,74.7,Complete,Pass,B,115,20,N,Average
+ST0075,Arjun Verma,9-A,84.6,86.2,98.9,86.5,95.6,0,91.8,Complete,Pass,A+,15,6,N,Good
+ST0076,Ananya Gupta,9-B,64.0,71.0,76.3,77.4,74.9,0,74.9,Complete,Pass,B,114,18,Y,At Risk
+ST0077,Vihaan Nair,10-A,78.1,100.0,100.0,82.0,86.1,0,92.0,Complete,Pass,A+,14,1,N,Good
+ST0078,Ishita Patel,10-B,98.7,93.5,83.4,92.4,96.7,0,91.5,Complete,Pass,A+,16,3,N,Excellent
+ST0079,Reyansh Kapoor,8-A,94.1,85.3,75.5,83.1,75.8,0,79.9,Complete,Pass,B,76,9,N,Good
+ST0080,Myra Das,8-B,93.7,92.3,97.7,78.6,91.2,0,90.0,Complete,Pass,A+,24,3,N,Excellent
+ST0081,Kabir Mehta,9-A,92.4,87.4,100.0,92.4,100.0,0,95.0,Complete,Pass,A+,8,4,N,Excellent
+ST0082,Saanvi Joshi,9-B,87.9,95.2,76.5,75.2,61.9,0,77.2,Complete,Pass,B,101,15,N,Good
+ST0083,Dhruv Singh,10-A,88.7,92.4,85.3,84.8,72.9,0,83.8,Complete,Pass,A,51,8,N,Good
+ST0084,Kiara Rao,10-B,98.6,65.9,59.3,48.4,37.9,0,52.9,Complete,Pass,D,194,31,N,At Risk
+ST0085,Aarav Sharma,8-A,78.4,86.8,76.4,87.5,82.3,0,83.2,Complete,Pass,A,53,7,N,Good
+ST0086,Aditi Iyer,8-B,98.6,93.4,85.6,87.1,69.9,0,84.0,Complete,Pass,A,49,9,N,Good
+ST0087,Arjun Verma,9-A,92.0,100.0,90.3,90.4,92.4,0,93.3,Complete,Pass,A+,11,5,N,Excellent
+ST0088,Ananya Gupta,9-B,77.3,61.0,64.5,69.8,83.8,0,69.8,Complete,Pass,C,145,23,N,Average
+ST0089,Vihaan Nair,10-A,89.0,95.1,79.0,79.7,87.0,0,85.2,Complete,Pass,A,39,7,N,Good
+ST0090,Ishita Patel,10-B,91.6,98.8,85.2,69.2,83.4,0,84.2,Complete,Pass,A,47,8,N,Good
+ST0091,Reyansh Kapoor,8-A,86.4,67.2,76.1,63.1,63.6,0,67.5,Complete,Pass,C,152,25,N,Average
+ST0092,Myra Das,8-B,81.2,86.2,85.6,70.9,81.9,0,81.2,Complete,Pass,A,69,13,N,Good
+ST0093,Kabir Mehta,9-A,75.1,37.6,49.1,45.0,54.5,0,46.6,Complete,Pass,D,200,33,N,At Risk
+ST0094,Saanvi Joshi,9-B,77.5,85.6,84.0,82.7,83.5,0,84.0,Complete,Pass,A,49,5,N,Good
+ST0095,Dhruv Singh,10-A,83.6,66.1,54.4,72.2,65.6,0,64.6,Complete,Pass,C,171,28,N,Average
+ST0096,Kiara Rao,10-B,79.0,71.4,63.8,57.5,68.7,0,65.4,Complete,Pass,C,166,28,N,Average
+ST0097,Aarav Sharma,8-A,96.8,76.3,89.7,60.4,65.5,0,73.0,Complete,Pass,B,131,20,N,Average
+ST0098,Aditi Iyer,8-B,88.6,72.4,63.2,78.8,76.4,0,72.7,Complete,Pass,B,134,23,N,Average
+ST0099,Arjun Verma,9-A,72.2,76.6,76.8,71.6,82.6,0,76.9,Complete,Pass,B,104,22,Y,At Risk
+ST0100,Ananya Gupta,9-B,91.6,54.0,62.3,51.5,47.7,0,53.9,Complete,Pass,D,191,32,N,At Risk
+ST0101,Vihaan Nair,10-A,90.1,66.0,77.7,76.1,76.0,0,73.9,Complete,Pass,B,121,20,N,Average
+ST0102,Ishita Patel,10-B,88.2,100.0,99.8,86.4,94.2,0,95.1,Complete,Pass,A+,7,2,N,Good
+ST0103,Reyansh Kapoor,8-A,90.8,81.6,92.5,65.9,79.3,0,79.8,Complete,Pass,B,78,10,N,Good
+ST0104,Myra Das,8-B,93.9,70.3,63.7,67.4,65.5,0,66.7,Complete,Pass,C,155,28,N,Average
+ST0105,Kabir Mehta,9-A,93.5,87.4,77.5,86.3,87.7,0,84.7,Complete,Pass,A,43,14,N,Good
+ST0106,Saanvi Joshi,9-B,95.5,92.0,82.5,68.0,68.6,0,77.8,Complete,Pass,B,94,14,N,Good
+ST0107,Dhruv Singh,10-A,94.5,78.3,88.1,70.4,74.8,0,77.9,Complete,Pass,B,91,16,N,Good
+ST0108,Kiara Rao,10-B,93.5,83.6,73.5,66.3,70.9,0,73.6,Complete,Pass,B,125,22,N,Average
+ST0109,Aarav Sharma,8-A,91.6,87.9,84.9,100.0,89.5,0,90.6,Complete,Pass,A+,21,4,N,Excellent
+ST0110,Aditi Iyer,8-B,83.8,100.0,82.5,72.6,73.3,0,82.1,Complete,Pass,A,60,11,N,Good
+ST0111,Arjun Verma,9-A,90.2,79.3,88.2,76.1,81.8,0,81.4,Complete,Pass,A,65,18,N,Good
+ST0112,Ananya Gupta,9-B,89.9,60.8,44.9,48.9,65.0,0,54.9,Complete,Pass,D,189,31,N,At Risk
+ST0113,Vihaan Nair,10-A,73.5,71.6,72.3,72.6,69.2,0,71.4,Complete,Pass,B,139,23,Y,At Risk
+ST0114,Ishita Patel,10-B,77.9,94.0,85.5,77.1,76.4,0,83.2,Complete,Pass,A,53,9,N,Good
+ST0115,Reyansh Kapoor,8-A,73.7,62.5,74.4,60.0,67.7,0,66.2,Complete,Pass,C,158,26,Y,At Risk
+ST0116,Myra Das,8-B,80.2,100.0,92.0,93.5,93.8,0,94.8,Complete,Pass,A+,9,1,N,Good
+ST0117,Kabir Mehta,9-A,93.9,60.7,50.8,44.0,61.0,0,54.1,Complete,Pass,D,190,32,N,At Risk
+ST0118,Saanvi Joshi,9-B,89.5,81.8,84.1,75.7,74.6,0,79.0,Complete,Pass,B,86,10,N,Good
+ST0119,Dhruv Singh,10-A,79.6,100.0,79.6,87.6,82.1,0,87.3,Complete,Pass,A,32,5,N,Good
+ST0120,Kiara Rao,10-B,86.6,73.9,81.2,87.3,84.7,0,81.8,Complete,Pass,A,62,11,N,Good
+ST0121,Aarav Sharma,8-A,86.7,85.7,71.4,66.4,67.8,0,72.8,Complete,Pass,B,132,21,N,Average
+ST0122,Aditi Iyer,8-B,83.0,100.0,89.5,77.9,80.7,0,87.0,Complete,Pass,A,34,5,N,Good
+ST0123,Arjun Verma,9-A,79.7,100.0,92.5,91.6,97.8,0,95.5,Complete,Pass,A+,5,3,N,Good
+ST0124,Ananya Gupta,9-B,85.3,80.2,71.0,90.6,91.1,0,83.2,Complete,Pass,A,53,6,N,Good
+ST0125,Vihaan Nair,10-A,91.9,100.0,85.7,98.8,80.7,0,91.3,Complete,Pass,A+,17,2,N,Excellent
+ST0126,Ishita Patel,10-B,87.4,99.9,94.0,79.6,88.7,0,90.6,Complete,Pass,A+,21,5,N,Good
+ST0127,Reyansh Kapoor,8-A,92.2,70.3,61.2,68.6,79.6,0,69.9,Complete,Pass,C,144,23,N,Average
+ST0128,Myra Das,8-B,100.0,82.3,66.0,69.3,71.0,0,72.2,Complete,Pass,B,136,24,N,Average
+ST0129,Kabir Mehta,9-A,94.7,100.0,85.9,77.8,85.9,0,87.4,Complete,Pass,A,31,8,N,Good
+ST0130,Saanvi Joshi,9-B,95.7,72.6,62.4,80.9,66.7,0,70.6,Complete,Pass,B,142,22,N,Average
+ST0131,Dhruv Singh,10-A,81.3,63.0,81.1,58.6,61.7,0,66.1,Complete,Pass,C,162,27,N,Average
+ST0132,Kiara Rao,10-B,100.0,71.9,60.1,72.9,59.9,0,66.2,Complete,Pass,C,158,26,N,Average
+ST0133,Aarav Sharma,8-A,87.3,66.1,46.1,54.3,41.5,0,52.0,Complete,Pass,D,195,34,N,At Risk
+ST0134,Aditi Iyer,8-B,89.8,83.4,78.2,83.5,69.7,0,78.7,Complete,Pass,B,87,17,N,Good
+ST0135,Arjun Verma,9-A,65.7,69.6,89.3,88.3,82.3,0,82.4,Complete,Pass,A,57,16,Y,At Risk
+ST0136,Ananya Gupta,9-B,80.9,100.0,70.3,90.4,77.2,0,84.5,Complete,Pass,A,45,4,N,Good
+ST0137,Vihaan Nair,10-A,88.6,66.1,62.4,50.0,54.5,0,58.2,Complete,Pass,D,185,31,N,At Risk
+ST0138,Ishita Patel,10-B,79.1,54.9,57.8,44.8,41.3,0,49.7,Complete,Pass,D,198,33,N,At Risk
+ST0139,Reyansh Kapoor,8-A,83.3,81.0,73.8,65.0,70.3,0,72.5,Complete,Pass,B,135,22,N,Average
+ST0140,Myra Das,8-B,81.9,92.2,77.3,74.1,88.0,0,82.9,Complete,Pass,A,56,10,N,Good
+ST0141,Kabir Mehta,9-A,100.0,84.9,92.0,81.0,86.6,0,86.1,Complete,Pass,A,36,10,N,Good
+ST0142,Saanvi Joshi,9-B,82.7,76.6,67.4,56.2,61.8,0,65.5,Complete,Pass,C,164,27,N,Average
+ST0143,Dhruv Singh,10-A,78.3,69.1,49.3,43.2,60.6,0,55.6,Complete,Pass,D,188,32,N,At Risk
+ST0144,Kiara Rao,10-B,90.5,88.9,71.5,78.7,71.1,0,77.6,Complete,Pass,B,97,16,N,Good
+ST0145,Aarav Sharma,8-A,79.0,65.7,64.1,63.7,68.6,0,65.5,Complete,Pass,C,164,27,N,Average
+ST0146,Aditi Iyer,8-B,96.6,64.1,61.8,65.0,55.9,0,61.7,Complete,Pass,C,176,32,N,Average
+ST0147,Arjun Verma,9-A,77.9,97.9,88.2,73.2,81.2,0,85.1,Complete,Pass,A,40,12,N,Good
+ST0148,Ananya Gupta,9-B,89.2,60.7,60.9,58.0,65.5,0,61.3,Complete,Pass,C,179,30,N,Average
+ST0149,Vihaan Nair,10-A,79.7,100.0,100.0,75.1,88.0,0,90.8,Complete,Pass,A+,20,3,N,Good
+ST0150,Ishita Patel,10-B,88.4,78.3,79.8,66.5,77.2,0,75.4,Complete,Pass,B,110,19,N,Good
+ST0151,Reyansh Kapoor,8-A,95.0,77.5,79.1,60.6,76.2,0,73.4,Complete,Pass,B,128,19,N,Average
+ST0152,Myra Das,8-B,82.8,83.5,83.4,94.4,77.7,0,84.8,Complete,Pass,A,42,6,N,Good
+ST0153,Kabir Mehta,9-A,100.0,79.5,91.8,79.4,89.5,0,85.1,Complete,Pass,A,40,12,N,Good
+ST0154,Saanvi Joshi,9-B,100.0,76.2,61.3,85.9,71.6,0,73.8,Complete,Pass,B,123,20,N,Average
+ST0155,Dhruv Singh,10-A,86.2,88.7,86.6,86.9,81.5,0,85.9,Complete,Pass,A,37,6,N,Good
+ST0156,Kiara Rao,10-B,89.6,62.7,73.4,67.0,62.3,0,66.4,Complete,Pass,C,157,25,N,Average
+ST0157,Aarav Sharma,8-A,80.0,59.4,56.6,63.0,46.5,0,56.4,Complete,Pass,D,187,32,N,At Risk
+ST0158,Aditi Iyer,8-B,100.0,71.4,55.7,68.1,72.6,0,66.9,Complete,Pass,C,154,27,N,Average
+ST0159,Arjun Verma,9-A,100.0,76.3,68.2,81.9,97.7,0,81.0,Complete,Pass,A,70,21,N,Good
+ST0160,Ananya Gupta,9-B,93.4,100.0,70.8,74.3,74.6,0,79.9,Complete,Pass,B,76,9,N,Good
+ST0161,Vihaan Nair,10-A,100.0,77.7,78.7,84.6,67.0,0,77.0,Complete,Pass,B,103,18,N,Good
+ST0162,Ishita Patel,10-B,89.8,85.8,73.1,67.8,68.8,0,73.9,Complete,Pass,B,121,21,N,Average
+ST0163,Reyansh Kapoor,8-A,84.3,59.1,60.7,56.1,70.6,0,61.6,Complete,Pass,C,177,28,N,Average
+ST0164,Myra Das,8-B,97.4,91.6,75.4,83.2,73.1,0,80.8,Complete,Pass,A,71,14,N,Good
+ST0165,Kabir Mehta,9-A,71.3,65.9,60.8,62.2,76.1,0,66.2,Complete,Pass,C,158,28,Y,At Risk
+ST0166,Saanvi Joshi,9-B,80.9,66.0,66.3,57.1,60.4,0,62.4,Complete,Pass,C,174,28,N,Average
+ST0167,Dhruv Singh,10-A,86.5,88.1,67.1,75.1,87.3,0,79.4,Complete,Pass,B,81,14,N,Good
+ST0168,Kiara Rao,10-B,69.2,69.6,57.9,71.1,61.4,0,65.0,Complete,Pass,C,167,29,Y,At Risk
+ST0169,Aarav Sharma,8-A,93.4,73.8,56.4,52.6,61.8,0,61.1,Complete,Pass,C,181,29,N,Average
+ST0170,Aditi Iyer,8-B,93.5,83.7,74.5,81.5,81.0,0,80.2,Complete,Pass,A,74,15,N,Good
+ST0171,Arjun Verma,9-A,84.8,91.4,87.0,77.0,83.4,0,84.7,Complete,Pass,A,43,14,N,Good
+ST0172,Ananya Gupta,9-B,85.8,80.1,66.1,73.8,78.7,0,74.7,Complete,Pass,B,115,19,N,Average
+ST0173,Vihaan Nair,10-A,80.4,80.9,58.1,73.8,61.0,0,68.4,Complete,Pass,C,149,26,N,Average
+ST0174,Ishita Patel,10-B,87.1,75.8,76.4,71.5,89.1,0,78.2,Complete,Pass,B,90,14,N,Good
+ST0175,Reyansh Kapoor,8-A,82.7,99.7,89.8,94.6,75.7,0,90.0,Complete,Pass,A+,24,5,N,Good
+ST0176,Myra Das,8-B,93.6,58.6,64.5,68.8,77.7,0,67.4,Complete,Pass,C,153,26,N,Average
+ST0177,Kabir Mehta,9-A,85.2,94.7,81.7,74.0,74.8,0,81.3,Complete,Pass,A,68,20,N,Good
+ST0178,Saanvi Joshi,9-B,95.0,79.1,72.9,71.7,77.8,0,75.4,Complete,Pass,B,110,16,N,Good
+ST0179,Dhruv Singh,10-A,63.2,68.4,71.2,78.0,88.4,0,76.5,Complete,Pass,B,106,19,Y,At Risk
+ST0180,Kiara Rao,10-B,75.8,87.9,78.5,86.4,76.8,0,82.4,Complete,Pass,A,57,10,N,Good
+ST0181,Aarav Sharma,8-A,85.5,81.5,67.1,89.7,68.3,0,76.6,Complete,Pass,B,105,14,N,Good
+ST0182,Aditi Iyer,8-B,100.0,86.4,81.3,90.5,78.4,0,84.2,Complete,Pass,A,47,8,N,Good
+ST0183,Arjun Verma,9-A,75.0,76.1,71.3,77.4,63.1,0,72.0,Complete,Pass,B,137,25,N,Average
+ST0184,Ananya Gupta,9-B,100.0,78.9,82.6,69.4,63.8,0,73.7,Complete,Pass,B,124,21,N,Average
+ST0185,Vihaan Nair,10-A,91.1,91.6,80.9,73.7,89.0,0,83.8,Complete,Pass,A,51,8,N,Good
+ST0186,Ishita Patel,10-B,99.0,92.9,87.7,88.2,83.6,0,88.1,Complete,Pass,A,29,6,N,Good
+ST0187,Reyansh Kapoor,8-A,82.2,66.7,53.2,51.4,62.6,0,58.5,Complete,Pass,D,184,30,N,At Risk
+ST0188,Myra Das,8-B,91.3,75.8,58.2,59.6,70.2,0,66.0,Complete,Pass,C,163,29,N,Average
+ST0189,Kabir Mehta,9-A,87.9,77.0,78.3,74.8,74.6,0,76.2,Complete,Pass,B,108,23,N,Good
+ST0190,Saanvi Joshi,9-B,82.2,96.6,95.8,90.1,94.4,0,94.2,Complete,Pass,A+,10,1,N,Good
+ST0191,Dhruv Singh,10-A,83.2,68.0,85.0,85.1,79.9,0,79.5,Complete,Pass,B,80,13,N,Good
+ST0192,Kiara Rao,10-B,87.1,90.2,91.7,91.3,90.3,0,90.9,Complete,Pass,A+,19,4,N,Good
+ST0193,Aarav Sharma,8-A,91.7,47.8,66.9,56.8,56.2,0,56.9,Complete,Pass,D,186,31,N,At Risk
+ST0194,Aditi Iyer,8-B,91.0,80.5,62.6,83.8,75.7,0,75.6,Complete,Pass,B,109,19,N,Good
+ST0195,Arjun Verma,9-A,78.9,100.0,95.0,100.0,98.5,0,98.4,Complete,Pass,A+,1,1,N,Good
+ST0196,Ananya Gupta,9-B,90.4,90.1,100.0,82.7,96.4,0,92.3,Complete,Pass,A+,13,2,N,Excellent
+ST0197,Vihaan Nair,10-A,85.9,75.9,86.9,75.4,70.8,0,77.2,Complete,Pass,B,101,17,N,Good
+ST0198,Ishita Patel,10-B,71.2,63.9,93.3,69.7,69.9,0,74.2,Complete,Pass,B,118,20,Y,At Risk
+ST0199,Reyansh Kapoor,8-A,100.0,85.6,91.4,62.2,72.0,0,77.8,Complete,Pass,B,94,12,N,Good
+ST0200,Myra Das,8-B,90.4,84.5,93.6,86.9,88.2,0,88.3,Complete,Pass,A,28,4,N,Good
